@@ -22,3 +22,11 @@ A linear regression line has an equation of the form Y = a + bX, where X is the 
 h-hypothesis which maps x to y  
 hθ(x) = θ0 + θ1(x)  
 shorthand: h(x) 
+
+**Cost Function:  **
+
+We can measure the accuracy of our hypothesis function by using a cost function. This takes an average difference  
+ (actually a fancier version of an average) of all the results of the hypothesis with inputs from x's and the actual  
+ output y's.  
+
+J(θ0,θ1)=12m∑i=1m(y^i−yi)2=12m∑i=1m(hθ(xi)−yi)2
