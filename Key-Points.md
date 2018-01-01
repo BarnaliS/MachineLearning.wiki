@@ -6,4 +6,19 @@ Any machine learning problem can be of 2 types:  1. Supervised   2. Unsupervised
 
 2. UnSupervised learning: a cluster of data is given and we do not know how the output should look like.  
 
-clustering: Take a collection 1000000 genes and find a way to automaticaly group these genes into groups that are somehow related to some other variables like lifespan, location etc.  non -clustering : the cocktail party where we need to distinguish between voice and music
+clustering: Take a collection 1000000 genes and find a way to automaticaly group these genes into groups that are somehow related to some other variables like lifespan, location etc.  
+
+non -clustering : the cocktail party where we need to distinguish between voice and music
+
+
+Linear Regression:   
+(x,y): training set
+(x(i),y(i)) is called a training example  
+m= no of training sets  
+x= input variable/feature  
+y= target variable/output  
+
+A linear regression line has an equation of the form Y = a + bX, where X is the explanatory variable and Y is the dependent variable. The slope of the line is b, and a is the intercept (the value of y when x = 0).  
+h-hypothesis which maps x to y  
+hθ(x) = θ0 + θ1(x)  
+shorthand: h(x) 
